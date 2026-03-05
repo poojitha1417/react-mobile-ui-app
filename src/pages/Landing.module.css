@@ -1,0 +1,35 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    height: 100%;
+    padding: 30px 20px;
+}
+
+.content {
+    margin-bottom: auto;
+    margin-top: auto;
+    /* Push content a bit down if needed, or leave normal flex */
+}
+
+.actions {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.primaryButton {
+    background-color: var(--primary-purple);
+    color: var(--white);
+    padding: 14px;
+    font-size: 16px;
+    width: 100%;
+}
+
+.secondaryButton {
+    background-color: var(--primary-purple-light);
+    color: var(--text-black);
+    padding: 14px;
+    font-size: 16px;
+    width: 100%;
+}

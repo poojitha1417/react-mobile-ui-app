@@ -1,0 +1,111 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    padding: 30px 20px;
+    background-color: var(--white);
+}
+
+.header {
+    margin-bottom: 30px;
+    margin-top: 10px;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.inputsGroup {
+    display: flex;
+    flex-direction: column;
+}
+
+.submitButton {
+    margin-top: 10px;
+    width: 100%;
+    padding: 14px;
+    font-size: 16px;
+    background-color: var(--primary-purple);
+    color: var(--white);
+}
+
+.submitButton:disabled {
+    background-color: var(--border-gray);
+    color: var(--white);
+    cursor: not-allowed;
+}
+
+.submitButtonPrimary {
+    margin-top: auto;
+    /* Push to bottom for signup */
+    width: 100%;
+    padding: 14px;
+    font-size: 16px;
+    background-color: var(--primary-purple);
+    color: var(--white);
+}
+
+.actionsBottom {
+    margin-top: auto;
+    padding-bottom: 20px;
+}
+
+/* Radio buttons styled to match Primary Purple */
+.radioGroupWrapper {
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+.radioGroupLabel {
+    display: block;
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 12px;
+}
+
+.radioOptions {
+    display: flex;
+    gap: 24px;
+}
+
+.radioLabel {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.radioInput {
+    display: none;
+    /* Hide default radio */
+}
+
+.customRadio {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    border: 1px solid var(--border-gray);
+    position: relative;
+    display: inline-block;
+    transition: all 0.2s ease;
+}
+
+.radioInput:checked+.customRadio {
+    border-color: var(--primary-purple);
+    background-color: var(--primary-purple);
+}
+
+.radioInput:checked+.customRadio::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: var(--white);
+}

@@ -1,0 +1,20 @@
+:root {
+  --font-family: 'Rubik', sans-serif;
+  
+  /* Colors */
+  --primary-purple: #6c25ff;
+  --primary-purple-light: rgba(108, 37, 255, 0.29); /* Hex #6C25FF4B */
+  --text-black: #1d2226;
+  --bg-color: #f7f8f9;
+  --border-gray: #cbcbcb;
+  --error-red: #dd4a3d;
+  --white: #ffffff;
+  --text-light: #7c7c7c; /* For placeholders or subtext */
+
+  /* Borders / Radii */
+  --border-radius-base: 6px;
+  --border-radius-pill: 30px;
+
+  /* Shadows */
+  --shadow-base: 0 4px 12px rgba(0,0,0,0.05);
+}

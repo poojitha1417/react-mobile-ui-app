@@ -1,0 +1,99 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600&display=swap');
+@import './tokens.css';
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--font-family);
+    background-color: var(--bg-color);
+    color: var(--text-black);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+#root {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Mobile Frame Container */
+.mobile-frame {
+    width: 375px;
+    height: 812px;
+    background-color: var(--white);
+    border-radius: 40px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Scale down the frame on smaller screens */
+@media (max-width: 400px) {
+    .mobile-frame {
+        width: 100%;
+        height: 100vh;
+        border-radius: 0;
+        box-shadow: none;
+    }
+}
+
+button {
+    font-family: var(--font-family);
+    cursor: pointer;
+    border: none;
+    border-radius: var(--border-radius-base);
+    font-weight: 500;
+    transition: opacity 0.2s ease;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+button:disabled {
+    background-color: var(--border-gray);
+    color: var(--white);
+    cursor: not-allowed;
+}
+
+input {
+    font-family: var(--font-family);
+    border: 1px solid var(--border-gray);
+    border-radius: var(--border-radius-base);
+    padding: 12px 16px;
+    font-size: 14px;
+    color: var(--text-black);
+    outline: none;
+    transition: border-color 0.2s ease;
+}
+
+input:focus {
+    border-color: var(--primary-purple);
+}
+
+.heading {
+    font-size: 28px;
+    font-weight: 500;
+    margin-bottom: 16px;
+    line-height: 1.2;
+}
+
+.subtext {
+    font-size: 18px;
+    font-weight: 400;
+    color: var(--text-light);
+    line-height: 1.5;
+    margin-bottom: 32px;
+}

@@ -1,0 +1,49 @@
+.inputContainer {
+    position: relative;
+    margin-bottom: 24px;
+}
+
+.inputField {
+    width: 100%;
+    height: 40px;
+    /* Base height plus padding */
+    padding: 12px 16px;
+    font-size: 14px;
+    border: 1px solid var(--border-gray);
+    border-radius: var(--border-radius-base);
+    background-color: transparent;
+    color: var(--text-black);
+}
+
+.inputLabel {
+    position: absolute;
+    left: 14px;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: var(--bg-color);
+    /* Match screen background to cut the line */
+    padding: 0 4px;
+    color: var(--text-light);
+    font-size: 14px;
+    transition: all 0.2s ease;
+    pointer-events: none;
+}
+
+.inputField:focus~.inputLabel,
+.inputLabel.focused {
+    top: 0;
+    font-size: 12px;
+    color: var(--primary-purple);
+    font-weight: 500;
+    background-color: var(--white);
+    /* White background so it breaks the border line */
+}
+
+/* White bg for screens other than profile, so label covers the border properly */
+:global(.screen-container) .inputLabel.focused {
+    background-color: var(--white);
+}
+
+.asterisk {
+    color: var(--error-red);
+}
